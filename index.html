@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#151515">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Klinika shabloni</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<script>document.documentElement.classList.add("js")</script>
+<header class="nav"><div class="wrap">
+<button class="burger" id="burger" type="button" aria-label="Bo‘limlar" aria-controls="menu" aria-expanded="false"><span></span></button>
+<a class="logo" href="#top" id="brand"></a>
+<div class="lang"><button class="lang-btn" id="langBtn" type="button" aria-label="Til" aria-haspopup="true" aria-expanded="false"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><path fill="#0099B5" d="M0 0h60v40H0z"/><path fill="#CE1126" d="M0 13h60v14H0z"/><path fill="#fff" d="M0 14h60v12H0z"/><path fill="#1EB53A" d="M0 27h60v13H0z"/><circle cx="11" cy="6.5" r="4.5" fill="#fff"/><circle cx="13" cy="6.5" r="4.5" fill="#0099B5"/><g fill="#fff"><circle cx="21" cy="4" r="1"/><circle cx="25" cy="4" r="1"/><circle cx="29" cy="4" r="1"/><circle cx="21" cy="9" r="1"/><circle cx="25" cy="9" r="1"/><circle cx="29" cy="9" r="1"/></g></svg><span>UZ</span></button><div class="lang-list" id="langList" hidden><button type="button" data-lang="uz" class="on"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><path fill="#0099B5" d="M0 0h60v40H0z"/><path fill="#CE1126" d="M0 13h60v14H0z"/><path fill="#fff" d="M0 14h60v12H0z"/><path fill="#1EB53A" d="M0 27h60v13H0z"/><circle cx="11" cy="6.5" r="4.5" fill="#fff"/><circle cx="13" cy="6.5" r="4.5" fill="#0099B5"/><g fill="#fff"><circle cx="21" cy="4" r="1"/><circle cx="25" cy="4" r="1"/><circle cx="29" cy="4" r="1"/><circle cx="21" cy="9" r="1"/><circle cx="25" cy="9" r="1"/><circle cx="29" cy="9" r="1"/></g></svg><span>UZ</span></button><button type="button" data-lang="ru"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#0039A6" d="M0 13h60v14H0z"/><path fill="#D52B1E" d="M0 27h60v13H0z"/></svg><span>RU</span></button><button type="button" data-lang="en"><svg class="flag" viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="8" d="M0 0l60 40M60 0L0 40"/><path stroke="#C8102E" stroke-width="3" d="M0 0l60 40M60 0L0 40"/><path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/><path stroke="#C8102E" stroke-width="8" d="M30 0v40M0 20h60"/></svg><span>EN</span></button></div></div>
+</div><nav id="menu" hidden></nav></header>
+
+<main id="top">
+<section class="hero"><img class="hero-img" src="images/Hero.webp" alt="" fetchpriority="high"><div class="wrap">
+<p class="eyebrow" id="heroEye">STOMATOLOGIYA KLINIKASI</p>
+<h1 id="heroTitle"></h1>
+<p class="hero-text" id="heroText"></p>
+<p><button class="btn hero-cta" id="heroCta" data-book type="button">Konsultatsiyaga yozilish</button></p>
+<div class="guarantee"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/></svg><span id="heroG">5 yil garantiya</span></div>
+</div></section>
+
+<section id="services"><div class="wrap"><h2>Xizmatlar</h2><div class="grid" id="serviceGrid"></div></div></section>
+
+<section id="doctors"><div class="wrap"><h2>Mutaxassislar</h2><div class="slider" id="docs"></div></div></section>
+
+<section id="clients"><div class="wrap">
+<h2>Bemorlarimiz tarixi</h2>
+<div class="slider cases" id="cases" role="region" aria-label="Davolash natijalari"></div>
+</div></section>
+
+<section id="how" class="how"><div class="wrap">
+<figure class="slot"><span>Rasm joyi</span><img src="images/how.webp" alt="Mister Dent klinikasida bemor" loading="lazy" onerror="this.remove()"></figure>
+<p class="kicker">QANDAY ISHLAYMIZ</p>
+<h2>Toshkentda davolanish: bitta safarda rejalashtirilgan</h2>
+<p>Chet eldan keladigan bemorlar uchun davolanishni safardan oldin rejalashtiramiz. Kelishingizdan avval nima qilinishi, necha tashrif kerakligi va narxini bilib olasiz.</p>
+<ol class="steps">
+<li>Telefon yoki Telegram orqali onlayn konsultatsiya</li>
+<li>Rentgen va suratlaringiz asosida dastlabki davolash rejasi va narxi</li>
+<li>Kelish sanasi va tashriflar jadvalini kelishish</li>
+<li>Klinikada tekshiruv, rejani tasdiqlash va davolash</li>
+<li>Uyga qaytgach parvarish bo‘yicha tavsiyalar va aloqa</li>
+</ol></div></section>
+
+<section class="stats" aria-label="Klinika raqamlarda"><div class="wrap">
+<div><b>1000+</b><span>baxtli tabassum</span></div><div><b>70%</b><span>byudjet tejaladi</span></div>
+<div><b>98%</b><span>muvaffaqiyatli holat</span></div><div><b>15+</b><span>yillik klinika tajribasi</span></div>
+</div></section>
+
+<section class="doubt"><div class="wrap">
+<h2>Ikkilanyapsizmi?</h2>
+<p>Onlayn murojaat qiling va dastlabki davolash rejasini oling. Bu sizni hech narsaga majburlamaydi.</p>
+<a class="btn" href="#contact">Davolash rejasini olish</a>
+</div></section>
+
+<section id="contact" class="ask"><div class="wrap">
+<p class="kicker">KONSULTATSIYA</p>
+<h2>Bizga yozing va davolash rejangizni oling</h2>
+<ul class="checks"><li>Narxlari ko‘rsatilgan davolash rejasi</li><li>Tashriflar soni va davomiyligi</li><li>Safar sanasini rejalashtirishda maslahat</li></ul>
+<form id="contactForm"><label for="n2">Ismingiz</label><input id="n2" required autocomplete="name"><label for="p2">Telefon (davlat kodi bilan)</label><input id="p2" type="tel" required placeholder="+" autocomplete="tel"><p><button class="btn" type="submit">Yuborish</button></p><div class="ok" id="ok2">Rahmat! Tez orada bog‘lanamiz.</div></form>
+</div></section>
+</main>
+
+<footer><div class="wrap about" id="about"></div><div class="wrap" style="margin-top:24px"><iframe class="map" title="Klinika manzili xaritada" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=41.2918416,69.357501&amp;z=17&amp;output=embed"></iframe></div></footer>
+
+<div class="reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="rt" hidden><div class="reader-bar"><button class="reader-close" id="readerClose" type="button">← Orqaga</button></div><article class="reader-body"><h1 id="rt"></h1><img class="reader-img" id="rimg" alt="" hidden><div id="rbody"></div><p class="reader-cta"><button class="btn" data-book type="button">Konsultatsiyaga yozilish</button></p></article></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="box">
+<button class="x" aria-label="Yopish" id="close">×</button>
+<h3 id="mt">Konsultatsiyaga yozilish</h3>
+<form id="bookForm"><label for="n">Ismingiz</label><input id="n" required><label for="p">Telefon</label><input id="p" type="tel" required placeholder="+998"><fieldset class="docpick"><legend>Shifokor</legend><div id="d"></div></fieldset>
+<p><button class="btn" type="submit">Yozilish</button></p><div class="ok" id="ok">So‘rov yuborildi. Tez orada qo‘ng‘iroq qilamiz.</div></form>
+</div></div>
+
+<script src="js/config.js"></script>
+<script src="js/ru.js"></script>
+<script src="js/en.js"></script>
+<script src="js/app.js"></script>
+<script src="js/footer.js"></script>
+</body>
+</html>
