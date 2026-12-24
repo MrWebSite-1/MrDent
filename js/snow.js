@@ -24,8 +24,11 @@
   }
   function size() {
     const k = Math.min(devicePixelRatio || 1, 2);
+    const old = w;
     w = c.clientWidth; h = c.clientHeight;
     c.width = w * k; c.height = h * k; x.setTransform(k, 0, 0, k, 0, 0);
+    // faqat balandlik o'zgarsa (manzil qatori), qorlar joyida qoladi
+    if (w === old) return;
     const n = Math.min(90, Math.round(w / 12)); // telefonda kamroq, kompda ko'proq
     flakes = Array.from({ length: n }, () => flake(Math.random() * h));
     for (let i = Math.max(5, Math.round(n / 7)); i > 0; i--) flakes.push(big(Math.random() * h));
