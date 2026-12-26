@@ -3,7 +3,7 @@ const CONFIG={
 brand:"Mister Dent",
 phone:"+998 95 170 66 69",
 logo:"images/logo.jpg",
-address:"Toshkent, Yashnobod tumani, Tuzel-2, 12B-uy",
+address:"Toshkent, Yashnobod tumani, Tuzel-2, 38-uy",
 hours:"Yozilish: Telegram yoki Instagram Direct orqali",
 telegram:"MrDentYordamchibot",
 map:"41.2918416,69.357501",
