@@ -448,3 +448,44 @@ footer .wrap.about{display:block}
 .docopt input:checked~i{border:5px solid var(--gold)}
 .docopt:has(input:focus-visible){outline:3px solid var(--gold);outline-offset:2px}
 .svc-quick{margin:14px 0 8px}
+
+/* ===== Ekran o'lchamlariga moslash ===== */
+/* xizmat rasmi kesilmasin */
+.reader-img.sq{width:min(100%,70vh);max-height:none;height:auto;margin-inline:auto}
+/* komp: matn va rasm/forma yonma-yon */
+@media(min-width:1000px){
+.how .wrap{max-width:1100px;display:grid;grid-template-columns:1fr 1fr;column-gap:56px;align-content:center;align-items:start}
+.how .wrap>*{grid-column:2}
+.how .wrap>figure{grid-column:1;grid-row:1/span 4;align-self:center;margin:0}
+.ask .wrap{max-width:1100px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto 1fr auto;column-gap:56px}
+.ask .wrap>*{grid-column:1}
+.ask .wrap>form{grid-column:2;grid-row:1/span 3}
+.ask .wrap>form+p{grid-column:2;grid-row:4}
+footer .wrap.about{display:grid;grid-template-columns:repeat(3,1fr);column-gap:40px;justify-items:start}
+.about>img,.about>p,.about>.soc,.about>h3,.about>small{grid-column:1/-1}
+}
+/* past ekranli telefonlar: ixcham ro'yxat */
+@media(max-height:700px),(max-width:360px){
+.modal{padding:10px}
+.modal .box{padding:18px 16px}
+.modal .box input:not([type=radio]){padding:9px 12px}
+.docopt{padding:5px 10px}
+.docopt img,.docany{width:34px;height:34px}
+}
+/* telefon yotiq holatda: ikki ustun */
+@media(orientation:landscape) and (max-height:520px) and (min-width:560px){
+.modal .box{width:min(700px,100%)}
+#bookForm{display:grid;grid-template-columns:1fr 1.2fr;column-gap:16px;align-content:start}
+#bookForm>*{grid-column:1}
+#bookForm>.docpick{grid-column:2;grid-row:1/span 7;margin:0}
+}
+.about h3{color:var(--on-dark)}
+header.nav.open{background:var(--secondary)}
+@media(min-width:1000px){.ask .wrap>form{align-self:end}}
+
+/* yangi bosh rasm: telefonda shifokor va bemor ko‘rinsin */
+@media(max-aspect-ratio:1/1){.hero-img{object-position:68% 50%}}
+/* forma ogohlantirishlari */
+.err{margin:6px 0 4px;font-size:13px;line-height:1.4;color:#c62828}
+.modal .box .err{color:#ff8a80}
+input[aria-invalid=true],.modal .box input[aria-invalid=true]:not([type=radio]){border-color:#e53935}
