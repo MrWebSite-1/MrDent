@@ -3,7 +3,7 @@ const CONFIG={
 brand:"Mister Dent",
 phone:"+998 95 170 66 69",
 logo:"images/logo.jpg",
-address:"Toshkent, Yashnobod tumani, Tuzel-2, 38-uy",
+address:"Toshkent, Yashnobod tumani, Tuzel-2, 12B-uy",
 hours:"Yozilish: Telegram yoki Instagram Direct orqali",
 telegram:"MrDentYordamchibot",
 map:"41.2918416,69.357501",
@@ -36,7 +36,7 @@ services:[
  intro:"Tishlovni to‘g‘rilash va jag‘ bo‘g‘imi (VNChS) faoliyatini tekshirish: breketlar, splint va jag‘ harakatini o‘lchash.",who:"Tishlar notekis joylashganda, tishlov buzilganda yoki jag‘ bo‘g‘imida og‘riq va noqulaylik bo‘lganda.",
  prices:[["Breketlar","4 500 000 so‘m dan"],["Konsultatsiya va rentgen","200 000 so‘m"],["Splint","5 500 000 so‘m"],["Aksiografiya (jag‘ harakatini o‘lchash)","200 USD"]]}],
 doctors:[
-{n:"Ergashev Botir Mamurjonovich",r:"Klinika direktori",e:"15+ yil",img:"images/doctor-ergashev-botir-mamurjonovich.webp",book:false,b:"Mister Dent klinikasi rahbari.\nDavolash sifati, zamonaviy uskunalar va bemorlar uchun qulay xizmat uchun mas‘ul."},
+{n:"Ergashev Botir Mamurjonovich",r:"Klinika direktori",e:"15+ yil",img:"images/doctor-ergashev-botir-mamurjonovich.webp",b:"Mister Dent klinikasi rahbari.\nDavolash sifati, zamonaviy uskunalar va bemorlar uchun qulay xizmat uchun mas‘ul."},
 {n:"Irisov Sardor Nigmatovich",r:"Terapevt stomatolog",e:"8 yil",img:"images/doctor-irisov-sardor-nigmatovich.webp",b:"Yo‘nalish: kariesni davolash, plombalash, kanal ishlovi va tishni saqlab qolish."},
 {n:"Mustafayeva Kamila Furqatovna",r:"Ortoped stomatolog",e:"10 yil",img:"images/doctor-mustafayeva-kamila-furqatovna.webp",b:"Yo‘nalish: koronkalar, protezlash va yo‘qolgan tishlarni tiklash."},
 {n:"Ergasheva Shahnoza Nigmatovna",r:"Jarroh stomatolog",e:"9 yil",img:"images/doctor-ergasheva-shahnoza-nigmatovna.webp",b:"Yo‘nalish: tish olish va jarrohlik amaliyotlari, implantatsiyaga tayyorgarlik."},
